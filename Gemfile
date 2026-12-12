@@ -22,7 +22,7 @@ gem "bootsnap", require: false
 # gem "rack-cors"
 
 # HTTP client for the weather provider [https://github.com/lostisland/faraday]
-gem "faraday", "~> 2.15"
+gem "faraday", "~> 2.16"
 # Alternative HTTP transport for the weather provider; builds the native llhttp parser [https://github.com/httprb/http]
 gem "http", "~> 6.0", ">= 6.0.4"
 
